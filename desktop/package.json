@@ -1,0 +1,42 @@
+{
+  "author": "Zee Developers",
+  "build": {
+    "appId": "co.uk.zeedevelopers.employeemonitor",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "linux": {
+      "category": "Office",
+      "target": [
+        "AppImage"
+      ]
+    },
+    "nsis": {
+      "allowToChangeInstallationDirectory": true,
+      "oneClick": false
+    },
+    "productName": "Employee Monitor",
+    "win": {
+      "target": [
+        "zip",
+        "nsis"
+      ],
+      "signAndEditExecutable": false
+    }
+  },
+  "description": "Employee Monitor desktop app \u2014 Dashboard mode (admin) + Tracker mode (employee)",
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "license": "MIT",
+  "main": "src/main.js",
+  "name": "employee-monitor",
+  "scripts": {
+    "dist:linux": "electron-builder --linux AppImage",
+    "dist:win": "electron-builder --win zip",
+    "start": "electron ."
+  },
+  "version": "2.0.0"
+}
