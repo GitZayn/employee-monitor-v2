@@ -1,0 +1,21 @@
+# Employee Monitor — one-command server (Node route)
+# 1. Change SETUP_KEY below to your own secret.
+# 2. Run: docker compose up -d
+# 3. Open the desktop app, server address http://YOUR-SERVER-IP:3000
+#    (put HTTPS in front for production — see README), register the
+#    first admin account using your SETUP_KEY.
+services:
+  employee-monitor:
+    build: ./server
+    container_name: employee-monitor
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      DATA_DIR: "/data"
+      SETUP_KEY: "CHANGE-ME-to-your-own-secret"
+    volumes:
+      - monitor-data:/data
+volumes:
+  monitor-data:

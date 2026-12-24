@@ -1,0 +1,9 @@
+node_modules/
+dist/
+server/data/
+server-php/config.php
+server-php/data/screenshots/*
+!server-php/data/screenshots/.gitkeep
+*.zip
+*.log
+.token-secret
