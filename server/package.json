@@ -1,0 +1,1 @@
+{"description":"Employee Monitor v2 server — zero dependencies, Node built-in SQLite","engines":{"node":">=22.5"},"license":"MIT","main":"index.js","name":"employee-monitor-server","scripts":{"start":"node index.js","test":"node test-api.js"},"version":"2.0.0"}
