@@ -1,0 +1,10 @@
+# Employee Monitor — route /api/... to api.php, protect private files
+RewriteEngine On
+RewriteRule ^api/(.*)$ api.php?__path=/api/$1 [QSA,L]
+RewriteRule ^api$ api.php?__path=/api/health [QSA,L]
+
+<FilesMatch "^(config\.php|config\.sample\.php)$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
+php_flag display_errors Off
